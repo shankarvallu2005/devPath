@@ -1,6 +1,6 @@
 ﻿import { useParams, Link } from 'react-router-dom'
 import { ArrowLeft, Clock, RotateCcw, Save, ExternalLink, BookOpen, Target, Lightbulb, Code, HelpCircle, Wrench } from 'lucide-react'
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
@@ -18,17 +18,18 @@ export function TopicDetailPage() {
   const { topicId } = useParams<{ topicId: string }>()
   const found = getTopicById(topicId || '')
   const { topicProgress, markTopicStatus, updateTopicProgress, logRevision, addStudySession } = useAppStore()
+  const [notes, setNotes] = useState('')
   const [minutes, setMinutes] = useState(30)
 
   const topic = found?.topic
   const stage = found?.stage
   const progress = topic ? topicProgress[topic.id] : undefined
-  const [notes, setNotes] = useState('')
-  const [notesTopicId, setNotesTopicId] = useState<string | undefined>(undefined)
-  if (topicId !== notesTopicId) {
-    setNotesTopicId(topicId)
+  
+  // Sync notes when navigating to a different topic.
+  // oxlint-disable-next-line react-hooks/exhaustive-deps -- intentionally sync only on topic change
+  useEffect(() => {
     setNotes(progress?.notes ?? topic?.notes ?? '')
-  }
+  }, [topicId])
 
   if (!topic || !stage) {
     return <div className="space-y-4"><Link to="/topics" className="inline-flex items-center text-sm text-muted-foreground hover:text-foreground"><ArrowLeft className="h-4 w-4 mr-1" />Back to topics</Link><p>Topic not found.</p></div>
@@ -122,7 +123,7 @@ export function TopicDetailPage() {
             <CardHeader><CardTitle>Resources</CardTitle></CardHeader>
             <CardContent className="space-y-2">
               {topic.resources.map((r) => (
-                <a key={r.url} href={r.url} target="_blank" rel="noreferrer noopener" className="flex items-center justify-between rounded-lg border p-3 hover:bg-accent/40 transition-colors">
+                <a key={r.url} href={r.url} target="_blank" rel="noreferrer" className="flex items-center justify-between rounded-lg border p-3 hover:bg-accent/40 transition-colors">
                   <div>
                     <p className="text-sm font-medium">{r.title}</p>
                     <p className="text-xs text-muted-foreground capitalize">{r.type}</p>
