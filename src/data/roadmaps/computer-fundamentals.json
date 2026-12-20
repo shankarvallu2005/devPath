@@ -1,0 +1,73 @@
+﻿{
+  "id": "computer-fundamentals",
+  "title": "Computer Fundamentals",
+  "description": "Understand how computers work under the hood so you can reason about performance, memory, and systems.",
+  "stages": [
+    {
+      "id": "computer-fundamentals",
+      "title": "Computer Fundamentals",
+      "description": "Core concepts every software engineer should know.",
+      "icon": "Cpu",
+      "estimatedHours": 20,
+      "difficulty": "Beginner",
+      "topics": [
+        {
+          "id": "how-computers-work",
+          "title": "How Computers Work",
+          "definition": "A computer is a machine that processes data using hardware and software through the fetch-decode-execute cycle.",
+          "why": "Knowing the basics helps you write efficient programs and debug system-level issues.",
+          "useCases": ["Performance reasoning", "Understanding memory limits", "Systems programming"],
+          "howItWorks": "The CPU fetches instructions from memory, decodes them, executes them, and stores results. RAM holds active data, while storage persists it.",
+          "examples": ["A CPU executing a loop", "RAM vs SSD when loading an app"],
+          "practice": ["Explain the CPU cycle in your own words", "Compare RAM and disk"],
+          "miniProjects": ["Draw a diagram of the CPU/memory/storage flow"],
+          "interviewQuestions": ["What happens when you run a program?", "Difference between RAM and ROM?"],
+          "resources": [{"title":"How Computers Work - Khan Academy","url":"https://www.khanacademy.org/computing/computers-and-internet","type":"course"}],
+          "estimatedHours": 3, "difficulty": "Beginner"
+        },
+        {
+          "id": "binary-and-data",
+          "title": "Binary & Data Representation",
+          "definition": "Binary is a base-2 number system using 0 and 1 to represent all data in computers.",
+          "why": "All data (text, images, numbers) is stored as bits; understanding this prevents bugs and clarifies limits.",
+          "useCases": ["Bitwise operations", "Color codes", "File formats", "Networking"],
+          "howItWorks": "Bits group into bytes (8 bits). Integers, floats (IEEE 754), and characters (ASCII/Unicode) have specific encodings.",
+          "examples": ["Decimal 10 = Binary 1010", "Character 'A' = 65 in ASCII"],
+          "practice": ["Convert 42 to binary", "Explain why 0.1 + 0.2 != 0.3 in JS"],
+          "miniProjects": ["Build a binary-to-decimal converter"],
+          "interviewQuestions": ["What is two's complement?", "How are floating point numbers stored?"],
+          "resources": [{"title":"Binary Numbers - CS50","url":"https://cs50.harvard.edu/x/","type":"course"}],
+          "estimatedHours": 3, "difficulty": "Beginner"
+        },
+        {
+          "id": "os-basics",
+          "title": "Operating Systems Basics",
+          "definition": "An operating system manages hardware resources and provides services to applications.",
+          "why": "Helps you understand processes, memory, files, and why programs behave the way they do.",
+          "useCases": ["Process management", "File permissions", "Concurrency"],
+          "howItWorks": "The OS kernel schedules processes, manages memory, handles I/O, and enforces security boundaries.",
+          "examples": ["Task manager showing processes", "Virtual memory"],
+          "practice": ["List what happens when you open a browser", "Explain process vs thread"],
+          "miniProjects": ["Explore processes using your OS task manager/htop"],
+          "interviewQuestions": ["What is a process vs a thread?", "What is virtual memory?"],
+          "resources": [{"title":"Operating Systems: Three Easy Pieces","url":"https://pages.cs.wisc.edu/~remzi/OSTEP/","type":"course"}],
+          "estimatedHours": 6, "difficulty": "Beginner"
+        },
+        {
+          "id": "memory-and-performance",
+          "title": "Memory & Performance Basics",
+          "definition": "Memory hierarchy (registers, cache, RAM, disk) determines how fast data can be accessed.",
+          "why": "Performance bugs often come from memory access patterns and unnecessary work.",
+          "useCases": ["Optimizing loops", "Caching", "Avoiding memory leaks"],
+          "howItWorks": "Faster memory is smaller and closer to the CPU. Programs benefit from locality of reference.",
+          "examples": ["Cache-friendly array iteration", "Memory leak in a long-running app"],
+          "practice": ["Explain stack vs heap", "Identify a memory leak scenario"],
+          "miniProjects": ["Profile a small script and observe memory usage"],
+          "interviewQuestions": ["Stack vs heap?", "What is a memory leak?"],
+          "resources": [{"title":"What Every Programmer Should Know About Memory","url":"https://people.freebsd.org/~lstewart/articles/cpumemory.pdf","type":"article"}],
+          "estimatedHours": 4, "difficulty": "Intermediate"
+        }
+      ]
+    }
+  ]
+}

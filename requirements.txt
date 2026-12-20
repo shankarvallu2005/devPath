@@ -1,0 +1,585 @@
+# Build DevPath - Personal Software Engineering Learning Platform
+
+You are an expert Senior Software Engineer and UI/UX Designer.
+
+Your task is to build a production-quality React application called **DevPath**.
+
+The goal is to create the best personal software engineering learning tracker. This is not just a TODO app. It should combine the best ideas from Roadmap.sh, Notion, GitHub Projects, LeetCode, and Trello.
+
+The code should be clean, scalable, reusable, and production-ready.
+
+---
+
+# Tech Stack
+
+Use:
+
+- React 19
+- Vite
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- React Router
+- React Hook Form
+- TanStack Query
+- Framer Motion
+- Lucide React
+- Recharts
+- Zustand
+- Local Storage for persistence (backend can be added later)
+
+Never use plain CSS files unless absolutely necessary.
+
+---
+
+# Code Quality
+
+Follow these principles:
+
+- Feature-based folder structure
+- Reusable components
+- Clean Architecture
+- SOLID principles
+- No duplicated code
+- Strong TypeScript typing
+- Responsive Design
+- Dark and Light themes
+- Mobile-first
+- Accessible UI
+- Maintainable code
+
+---
+
+# Folder Structure
+
+Create a scalable architecture.
+
+Example:
+
+src/
+
+assets/
+
+components/
+
+features/
+
+hooks/
+
+layouts/
+
+pages/
+
+services/
+
+types/
+
+utils/
+
+routes/
+
+context/
+
+store/
+
+data/
+
+constants/
+
+---
+
+# Application Name
+
+DevPath
+
+---
+
+# Main Layout
+
+The application must have:
+
+Top Navbar
+
+Left Sidebar
+
+Main Content Area
+
+Optional Right Panel
+
+Responsive Mobile Navigation
+
+Dark Mode
+
+---
+
+# Sidebar
+
+Dashboard
+
+Learning Roadmap
+
+Daily Planner
+
+Topics
+
+Projects
+
+DSA Tracker
+
+Notes
+
+Interview Prep
+
+Analytics
+
+Settings
+
+---
+
+# Dashboard
+
+Display:
+
+Welcome Card
+
+Overall Progress
+
+Current Learning Stage
+
+Today's Tasks
+
+Current Streak
+
+Study Hours
+
+Completed Topics
+
+Revision Due
+
+Active Projects
+
+Quick Notes
+
+Upcoming Goals
+
+Recent Activity
+
+Weekly Progress Graph
+
+Monthly Progress
+
+---
+
+# Learning Roadmap
+
+Create collapsible roadmap sections.
+
+Each section has progress.
+
+Stages:
+
+Computer Fundamentals
+
+Programming Fundamentals
+
+Git & GitHub
+
+HTML
+
+CSS
+
+JavaScript
+
+React
+
+Node.js
+
+Express
+
+REST APIs
+
+Authentication
+
+SQL
+
+MongoDB
+
+Testing
+
+DevOps
+
+Cloud
+
+System Design
+
+AI Engineering
+
+Projects
+
+Interview Preparation
+
+---
+
+# Every Stage
+
+Each stage should display:
+
+Progress Bar
+
+Topics Completed
+
+Estimated Time
+
+Difficulty
+
+Status
+
+Projects Related
+
+Revision Status
+
+Notes
+
+Resources
+
+---
+
+# Every Topic
+
+Each topic page should contain:
+
+Title
+
+Definition
+
+Why this topic exists
+
+Real-world use cases
+
+Internal Working
+
+Visual Explanation placeholder
+
+Examples
+
+Practice Problems
+
+Mini Projects
+
+Interview Questions
+
+Resources
+
+Personal Notes
+
+Revision History
+
+Status
+
+Confidence Level
+
+Study Time
+
+Completion Date
+
+Last Revised
+
+---
+
+# Status Levels
+
+Do NOT use only completed/not completed.
+
+Use:
+
+Not Started
+
+Learning
+
+Practicing
+
+Can Explain
+
+Mastered
+
+Represent visually with colors and icons.
+
+---
+
+# Daily Planner
+
+Allow user to:
+
+Create daily tasks
+
+Assign topics
+
+Mark completed
+
+Set study hours
+
+Track streak
+
+Track focus
+
+---
+
+# DSA Tracker
+
+Track:
+
+Arrays
+
+Strings
+
+Hash Maps
+
+Two Pointer
+
+Sliding Window
+
+Binary Search
+
+Stack
+
+Queue
+
+Linked List
+
+Trees
+
+BST
+
+Heap
+
+Trie
+
+Graphs
+
+Greedy
+
+Backtracking
+
+Dynamic Programming
+
+Each topic tracks:
+
+Concept Progress
+
+Problems Solved
+
+Easy
+
+Medium
+
+Hard
+
+Mistakes
+
+Revision
+
+Notes
+
+---
+
+# Projects
+
+Each project contains:
+
+Title
+
+Description
+
+Tech Stack
+
+Progress
+
+Planning
+
+Design
+
+Frontend
+
+Backend
+
+Database
+
+Authentication
+
+Testing
+
+Deployment
+
+Completed
+
+GitHub Link
+
+Live Demo
+
+Notes
+
+---
+
+# Notes
+
+Markdown editor.
+
+Support:
+
+Headings
+
+Code Blocks
+
+Tables
+
+Images
+
+Links
+
+Search
+
+Tagging
+
+---
+
+# Analytics
+
+Create charts for:
+
+Study Hours
+
+Weekly Progress
+
+Monthly Progress
+
+Topic Completion
+
+DSA Progress
+
+Project Progress
+
+Learning Time
+
+Revision Frequency
+
+---
+
+# Search
+
+Global Search.
+
+Search:
+
+Topics
+
+Projects
+
+Notes
+
+DSA
+
+Resources
+
+---
+
+# Settings
+
+Dark Mode
+
+Light Mode
+
+Theme
+
+Export Data
+
+Import Data
+
+Reset Progress
+
+---
+
+# Data Structure
+
+Do NOT hardcode roadmap inside React components.
+
+Store roadmap inside JSON files.
+
+Example:
+
+computer-fundamentals.json
+
+javascript.json
+
+react.json
+
+backend.json
+
+dsa.json
+
+system-design.json
+
+Render everything dynamically.
+
+---
+
+# UI Style
+
+Modern SaaS Dashboard
+
+Rounded Cards
+
+Glassmorphism (light)
+
+Clean spacing
+
+Smooth animations
+
+Professional typography
+
+Minimal
+
+Use shadcn/ui components whenever possible.
+
+---
+
+# Performance
+
+Lazy loading
+
+Code splitting
+
+Memoization where necessary
+
+Reusable hooks
+
+Optimized rendering
+
+---
+
+# Deliverables
+
+Generate:
+
+Complete folder structure
+
+Reusable components
+
+TypeScript interfaces
+
+Sample JSON data
+
+Routing
+
+Responsive layout
+
+State management
+
+Working dashboard
+
+Professional UI
+
+Production-ready code
+
+Do not leave placeholders unless absolutely necessary.
+
+Think like a senior software architect building a real SaaS application.
